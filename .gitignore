@@ -1,4 +1,4 @@
 venv
 **/dataset_balanced
 **/cleaned_student_dataset.csv
-**/final_Unsupervised_result.csv
+**/final_unsupervised_results.csv
